@@ -206,7 +206,7 @@
     <h2>Resume</h2>
     <p>You can download my latest resume to explore my educational background, skills, and project experience.</p>
     <p>Click the button below to get a copy of my detailed CV in PDF format.</p>
-    <button class="btn" onclick="window.open('{{ url_for('static', filename='BUBATHULA NITHISH KUMAR.pdf') }}')">📄 Download CV</button>
+    <a class="btn" href="{{ url_for('static', filename='BUBATHULA NITHISH KUMAR.pdf') }}" target="_blank">📄 Download CV</a>
   </section>
 
   <!-- Contact Section -->
