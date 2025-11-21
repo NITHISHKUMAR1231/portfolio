@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nithish Kumar | Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #1a1a1a; /* Dark Grey */
+      color: white;
+      scroll-behavior: smooth;
+    }
+
+    section {
+      padding: 80px 20px;
+      text-align: center;
+      background: #1a1a1a; /* Dark Grey */
+    }
+
+    h1, h2 {
+      color: #00bcd4;
+      margin-bottom: 20px;
+    }
+
+    p {
+      max-width: 800px;
+      margin: 0 auto 20px;
+      line-height: 1.8;
+      color: #e0e0e0;
+    }
+
+    /* All sections same color */
+    #home, #about, #projects, 
+    #certificates, #resume, #contact {
+      background: #1a1a1a; /* Dark Grey */
+    }
+
+    /* Skills */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .skill {
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 25px;
+      padding: 10px 25px;
+      transition: 0.3s;
+    }
+    .skill:hover {
+      background: #00bcd4;
+      color: black;
+      transform: scale(1.1);
+    }
+
+    /* Buttons */
+    .btn {
+      background: #00bcd4;
+      color: black;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: white;
+      transform: scale(1.1);
+    }
+
+    /* Project boxes */
+    .project {
+      background: rgba(255, 255, 255, 0.1);
+      margin: 15px auto;
+      padding: 20px;
+      border-radius: 15px;
+      max-width: 700px;
+      transition: 0.3s;
+      color: white;
+    }
+    .project:hover {
+      background: #00bcd4;
+      color: black;
+      transform: scale(1.05);
+    }
+
+    /* Certificates */
+    .certificate {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      margin: 10px auto;
+      border-radius: 15px;
+      max-width: 600px;
+    }
+
+    /* Social Links */
+    .social-links {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .social-links a {
+      background: rgba(255, 255, 255, 0.15);
+      color: #00bcd4;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: 0.3s;
+      border: 1px solid #00bcd4;
+    }
+
+    .social-links a:hover {
+      background: #00bcd4;
+      color: black;
+      transform: scale(1.1);
+    }
+
+    a {
+      color: #00bcd4;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Home Section -->
+  <section id="home">
+
+    <!-- Profile Image -->
+    <img src="{{ url_for('static', filename='resumepic.jpg') }}" 
+         alt="Profile Picture"
+         style="width:180px; height:180px; border-radius:50%; border:3px solid #00bcd4; object-fit:cover; margin-bottom:20px;">
+
+    <h1>Welcome to My Portfolio</h1>
+    <p>Hi, I'm <strong>Nithish Kumar</strong> — a passionate IT graduate and Machine Learning developer dedicated to innovation and technology.</p>
+
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/nithishkumarbubathula" target="_blank">🔗 LinkedIn</a>
+      <a href="https://github.com/NITHISHKUMAR1231" target="_blank">💻 GitHub</a>
+      <a href="#" target="_blank">🌐 Portfolio</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I enjoy developing web and machine learning applications using <b>Python</b>, <b>Flask</b>, and <b>SQL</b>.  
+      My goal is to create simple, practical, and meaningful solutions that make an impact.
+    </p>
+
+    <h3>Technical Skills</h3>
+    <div class="skills">
+      <div class="skill">🐍 Python</div>
+      <div class="skill">🌐 Flask</div>
+      <div class="skill">🧠 Machine Learning</div>
+      <div class="skill">💾 SQL</div>
+      <div class="skill">💻 HTML & CSS</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>🖋️ Machine Learning using Signature Verification</h3>
+      <p>Developed a model to verify handwritten signatures using image processing and ML algorithms like CNN.</p>
+    </div>
+
+    <div class="project">
+      <h3>🏠 House Price Prediction</h3>
+      <p>Predicts house prices based on features such as area, number of rooms, and location using Linear Regression.</p>
+    </div>
+
+    <div class="project">
+      <h3>🩸 Diabetes Prediction</h3>
+      <p>Predicts diabetes based on health parameters using Logistic Regression.</p>
+    </div>
+
+    <div class="project">
+      <h3>🌊 Sonar Rock vs Mine Detection</h3>
+      <p>Machine learning classifier distinguishing rocks from mines underwater.</p>
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates">
+    <h2>Certificates</h2>
+    <div class="certificate">📜 Python Programming – Institute</div>
+    <div class="certificate">📜 Machine Learning – AWS</div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <p>You can download my latest resume to explore my educational background, skills, and project experience.</p>
+    <p>Click the button below to get a copy of my detailed CV in PDF format.</p>
+    <button class="btn" onclick="window.open('{{ url_for('static', filename='BUBATHULA NITHISH KUMAR.pdf') }}')">📄 Download CV</button>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>📧 <a href="mailto:nithishkumarbubathula@gmail.com">nithishkumarbubathula@gmail.com</a></p>
+    <p>📱 +91 8464946216</p>
+    <p>🌍 India</p>
+  </section>
+
+</body>
+</html>
